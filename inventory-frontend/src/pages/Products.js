@@ -1,3 +1,4 @@
+import "./Products.css";
 import { useEffect } from "react";
 import { useStore } from "../store/useStore";
 
@@ -8,7 +9,7 @@ export default function Products() {
 
   return (
     <div className="p-4">
-      <h2 className="text-xl mb-4">Products</h2>
+      <div className="page-container">
       <table className="w-full border">
         <thead>
           <tr>
@@ -37,6 +38,7 @@ export default function Products() {
           ))}
         </tbody>
       </table>
+      </div>
     </div>
   );
 }

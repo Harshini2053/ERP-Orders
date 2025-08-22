@@ -1,0 +1,36 @@
+.products {
+  padding: 20px;
+}
+
+.products h2 {
+  margin-bottom: 20px;
+}
+
+.product-list {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.product-list th, .product-list td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.product-list th {
+  background-color: #007bff;
+  color: white;
+}
+.page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Full screen height */
+  text-align: center;
+}
+
+.page-container h1, 
+.page-container p, 
+.page-container button {
+  margin: 10px 0;
+}
+

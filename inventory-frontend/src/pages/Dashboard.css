@@ -1,0 +1,28 @@
+.dashboard {
+  text-align: center;
+  padding: 50px;
+}
+
+.dashboard h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.dashboard p {
+  font-size: 16px;
+  color: #555;
+}
+.page-container {
+  display: flex;
+  flex-direction: column; /* 👈 stack items top-to-bottom */
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Full screen height */
+  text-align: center;
+}
+
+.page-container h1, 
+.page-container p, 
+.page-container button {
+  margin: 10px 0;
+}

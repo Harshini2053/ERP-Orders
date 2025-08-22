@@ -12,6 +12,7 @@ export const useStore = create((set, get) => ({
   orders: [],
 
   setToken: (access, refresh) => set({ token: access, refresh }),
+  logout: () => set({ access: null, refresh: null }),
 
   fetchProducts: async () => {
     const { token } = get();

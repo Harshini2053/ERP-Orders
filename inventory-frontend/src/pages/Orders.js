@@ -1,3 +1,4 @@
+import "./Orders.css";
 import { useEffect } from "react";
 import { useStore } from "../store/useStore";
 
@@ -7,8 +8,8 @@ export default function Orders() {
   useEffect(() => { fetchOrders(); }, [fetchOrders]);
 
   return (
-    <div className="p-4">
-      <h2 className="text-xl mb-4">Orders</h2>
+    <div className="page-container">
+      <div className="page-container">
       <table className="w-full border">
         <thead>
           <tr>
@@ -25,6 +26,7 @@ export default function Orders() {
           ))}
         </tbody>
       </table>
+      </div>
     </div>
   );
 }
